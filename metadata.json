@@ -1,0 +1,5 @@
+{
+  "name": "Copy of LoRA Dataset Captioner",
+  "description": "A specialized tool for generating high-quality image captions for AI model training (SDXL, Flux, LoRA) using Gemini Vision capabilities.",
+  "requestFramePermissions": []
+}
